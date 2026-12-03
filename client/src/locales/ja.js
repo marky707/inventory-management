@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -111,6 +112,15 @@ export default {
     avgOrderValue: '平均注文額',
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
+    submittedOrders: {
+      title: '発注済みの注文',
+      empty: '補充発注はまだありません。',
+      submitted: '発注日',
+      total: '合計',
+      leadTime: 'リードタイム',
+      status: 'ステータス',
+      submittedStatus: '発注済み'
+    },
     quantity: '数量',
     table: {
       orderNumber: '注文番号',
@@ -309,6 +319,40 @@ export default {
     english: 'English',
     japanese: '日本語',
     selectLanguage: '言語を選択'
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を設定し、需要ギャップを埋めるための推奨購入品目を確認します',
+    budget: '予算',
+    budgetLabel: '補充発注の予算',
+    orderTotal: '注文合計',
+    remaining: '残り予算',
+    recommendations: '推奨品目',
+    empty: '予算を増やすと推奨品目が表示されます',
+    placeOrder: '注文する',
+    placing: '注文中...',
+    leadTimeDays: '{count}日',
+    loadError: '推奨品目の読み込みに失敗しました',
+    orderError: '注文の送信に失敗しました',
+    confirmation: '注文 {orderNumber} を送信しました。配達予定日: {date}',
+    viewOrders: '注文を表示',
+    trend: {
+      increasing: '増加',
+      stable: '安定',
+      decreasing: '減少'
+    },
+    table: {
+      sku: 'SKU',
+      item: '品目',
+      trend: 'トレンド',
+      gap: '需要ギャップ',
+      quantity: '発注数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    }
   },
 
   // Common
