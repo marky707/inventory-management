@@ -51,5 +51,8 @@ logs/
 # Playwright MCP artifacts
 .playwright-mcp/
 
+# Claude Code agent worktrees (temporary isolated checkouts)
+.claude/worktrees/
+
 # Environment variables
 .env
