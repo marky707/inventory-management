@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -111,6 +112,15 @@ export default {
     avgOrderValue: 'Avg Order Value',
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders submitted yet.',
+      submitted: 'Submitted',
+      total: 'Total',
+      leadTime: 'Lead Time',
+      status: 'Status',
+      submittedStatus: 'Submitted'
+    },
     quantity: 'Qty',
     table: {
       orderNumber: 'Order Number',
@@ -309,6 +319,40 @@ export default {
     english: 'English',
     japanese: 'Japanese',
     selectLanguage: 'Select Language'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and review recommended purchases to cover demand gaps',
+    budget: 'Budget',
+    budgetLabel: 'Restocking budget',
+    orderTotal: 'Order Total',
+    remaining: 'Remaining',
+    recommendations: 'Recommended Items',
+    empty: 'Increase the budget to see recommendations',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    leadTimeDays: '{count} days',
+    loadError: 'Failed to load recommendations',
+    orderError: 'Failed to place order',
+    confirmation: 'Order {orderNumber} submitted. Expected delivery: {date}.',
+    viewOrders: 'View orders',
+    trend: {
+      increasing: 'Increasing',
+      stable: 'Stable',
+      decreasing: 'Decreasing'
+    },
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      gap: 'Demand Gap',
+      quantity: 'Qty to Order',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    }
   },
 
   // Common
